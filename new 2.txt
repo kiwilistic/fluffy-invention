@@ -1,0 +1,427 @@
+<html><head><meta name="viewport" content="width=device-width"><title>https://chat.z.ai/c/c8d8247f-b530-4094-b786-9a8c6e032411</title><link rel="stylesheet" type="text/css" href="resource://content-accessible/viewsource.css"></head><body id="viewsource" style="tab-size: 4"><span id="line1"><span></span><span class="doctype">&lt;!doctype html&gt;</span><span>
+</span></span><span id="line2"><span></span><span>&lt;<span class="start-tag">html</span> <span class="attribute-name">lang</span>="<a class="attribute-value">en</a>"&gt;</span><span>
+</span></span><span id="line3"><span>	</span><span>&lt;<span class="start-tag">head</span>&gt;</span><span>
+</span></span><span id="line4"><span>		</span><span>&lt;<span class="start-tag">meta</span> <span class="attribute-name">charset</span>="<a class="attribute-value">utf-8</a>" <span>/</span>&gt;</span><span>
+</span></span><span id="line5"><span>		</span><span>&lt;<span class="start-tag">link</span> <span class="attribute-name">rel</span>="<a class="attribute-value">icon</a>" <span class="attribute-name">type</span>="<a class="attribute-value">image/png</a>" <span class="attribute-name">sizes</span>="<a class="attribute-value">512x512</a>"
+</span></span><span id="line6"><span>			<span class="attribute-name">href</span>="<a class="attribute-value" href="view-source:https://z-cdn.chatglm.cn/z-ai/static/logo.svg">https://z-cdn.chatglm.cn/z-ai/static/logo.svg</a>" <span>/</span>&gt;</span><span>
+</span></span><span id="line7"><span>		</span><span>&lt;<span class="start-tag">link</span> <span class="attribute-name">rel</span>="<a class="attribute-value">shortcut icon</a>" <span class="attribute-name">href</span>="<a class="attribute-value" href="view-source:https://z-cdn.chatglm.cn/z-ai/static/logo.svg">https://z-cdn.chatglm.cn/z-ai/static/logo.svg</a>"&gt;</span><span>
+</span></span><span id="line8"><span>		</span><span>&lt;<span class="start-tag">link</span> <span class="attribute-name">rel</span>="<a class="attribute-value">apple-touch-icon</a>" <span class="attribute-name">sizes</span>="<a class="attribute-value">512x512</a>" <span class="attribute-name">href</span>="<a class="attribute-value" href="view-source:https://chat.z.ai/c/Chat%20with%20Z.ai%20-%20Free%20AI%20Chatbot%20powered%20by%20GLM-4.5">Chat with Z.ai - Free AI Chatbot powered by GLM-4.5</a>"&gt;</span><span>
+</span></span><span id="line9"><span>		</span><span>&lt;<span class="start-tag">meta</span> <span class="attribute-name">name</span>="<a class="attribute-value">apple-mobile-web-app-title</a>" <span class="attribute-name">content</span>="<a class="attribute-value">Chat with Z.ai - Free AI Chatbot powered by GLM-4.5</a>" <span>/</span>&gt;</span><span>
+</span></span><span id="line10"><span>		</span><span>&lt;<span class="start-tag">meta</span> <span class="attribute-name">name</span>="<a class="attribute-value">description</a>" <span class="attribute-name">content</span>="<a class="attribute-value">Start a free chat with your AI expert for code and smart tools. Tell Z.ai what you need—a complete full-stack application, a stunning presentation, or professional-grade writing—and get instant results.</a>"&gt;</span><span>
+</span></span><span id="line11"><span>		</span><span>&lt;<span class="start-tag">meta</span> <span class="attribute-name">name</span>="<a class="attribute-value">keywords</a>" <span class="attribute-name">content</span>="<a class="attribute-value">AI chat, chatbot, z.ai chat, free ai chat, free ai chat no login, GLM-4.5, GLM-4.5 chat, GLM-4.1V, GLM-4.5V, AI assistant chat, AI PPT, AI presentation maker, AI slide maker, slide deck, pitch deck, AI deck generator, free pitch deck generator, AI writer, AI writing assistant, AI code generator, full stack code generation, AI full stack developer, claudecode, code writer ai, magic design, magic design tool, AI inspiration board, visual brainstorming AI, chat with AI, AI对话, AI聊天, 聊天机器人, 免费AI聊天, AI做PPT, AI融资PPT, AI写融资方案, AI写作, AI写代码, 全栈开发, 灵感画板, z.ai, zai, free AI, AI tool, AI helper, AI for students, AI for marketers, AI for content creation, ChatGPT, chat gpt free, gpt chat, Claude chat, Poe AI, YouChat, Jasper AI, deepseek, qwen, 豆包, 文心一言, AI搜问答, 写作灵感AI, 代码解释工具, PPT思路生成, 如何用AI做PPT, 哪个AI写作工具免费, AI可以写代码吗, create pitch deck from brief, AI business plan presentation, marketing report slides, AI academic paper assistant, AI legal contract drafting, write social media calendar, AI email responder, debug javascript with AI, refactor python code, generate SQL query from text, build landing page with AI, mood board creator AI, AI storyboard generator, visual brainstorming tool, mind map AI, how to fix writer's block, my code has a bug help, presentation ideas for marketing, I need a business idea, stuck on coding problem, AI for Google Slides, AI for PowerPoint, VS Code AI assistant, AI for Notion, AI for Figma, 根据会议纪要生成PPT, AI写论文初稿, AI写合同草稿, AI生成社交媒体文案, AI前端代码生成, AI重构代码, AI生成故事板, AI思维导图, 我没有写作灵感怎么办, 代码bug在线解决, Figma插件AI, AI math problem solver from image, AI geoguessr solver, image to code generator, table extractor from image, chart data extractor, document analysis AI, image caption generator, visual Q<span><span>&amp;</span>A</span>, aI VLM chat, aI vision chat, 看图猜成语, AI拍照解题, 数学题解答, 物理题解答, GeoGuess AI, 图片转表格, 图片读数据, 看图问答, VLM聊天,analyze video, summarize video content, generate video transcript, find object in image, what is in this picture, 视频分析, 视频内容摘要, 生成视频字幕, 图片里有什么, 识别图中物体</a>"&gt;</span><span>
+</span></span><span id="line12"><span>		
+</span></span><span id="line13"><span>		</span><span>&lt;<span class="start-tag">link</span> <span class="attribute-name">rel</span>="<a class="attribute-value">manifest</a>" <span class="attribute-name">href</span>="<a class="attribute-value" href="view-source:https://z-cdn.chatglm.cn/z-ai/frontend/static/manifest.json">https://z-cdn.chatglm.cn/z-ai/frontend/static/manifest.json</a>" <span>/</span>&gt;</span><span>
+</span></span><span id="line14"><span>		</span><span>&lt;<span class="start-tag">meta</span>
+</span></span><span id="line15"><span>			<span class="attribute-name">name</span>="<a class="attribute-value">viewport</a>"
+</span></span><span id="line16"><span>			<span class="attribute-name">content</span>="<a class="attribute-value">width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover</a>"
+</span></span><span id="line17"><span>		<span>/</span>&gt;</span><span>
+</span></span><span id="line18"><span>		</span><span>&lt;<span class="start-tag">meta</span> <span class="attribute-name">name</span>="<a class="attribute-value">theme-color</a>" <span class="attribute-name">content</span>="<a class="attribute-value">#F4F6F8</a>" <span>/</span>&gt;</span><span>
+</span></span><span id="line19"><span>		</span><span>&lt;<span class="start-tag">link</span>
+</span></span><span id="line20"><span>			<span class="attribute-name">rel</span>="<a class="attribute-value">search</a>"
+</span></span><span id="line21"><span>			<span class="attribute-name">type</span>="<a class="attribute-value">application/opensearchdescription+xml</a>"
+</span></span><span id="line22"><span>			<span class="attribute-name">title</span>="<a class="attribute-value">Chat with Z.ai - Free AI Chatbot powered by GLM-4.5</a>"
+</span></span><span id="line23"><span>			<span class="attribute-name">href</span>="<a class="attribute-value" href="view-source:https://z-cdn.chatglm.cn/z-ai/frontend/static/opensearch.xml">https://z-cdn.chatglm.cn/z-ai/frontend/static/opensearch.xml</a>"
+</span></span><span id="line24"><span>		<span>/</span>&gt;</span><span>
+</span></span><span id="line25"><span>		</span><span>&lt;<span class="start-tag">script</span> <span class="attribute-name">async</span> <span class="attribute-name">src</span>="<a class="attribute-value" href="view-source:https://www.googletagmanager.com/gtag/js?id=G-Z8QTHYBHP3">https://www.googletagmanager.com/gtag/js?id=G-Z8QTHYBHP3</a>"&gt;</span><span></span><span>&lt;/<span class="end-tag">script</span>&gt;</span><span>
+</span></span><span id="line26"><span>		</span><span>&lt;<span class="start-tag">script</span>&gt;</span><span>
+</span></span><span id="line27"><span>			window.dataLayer = window.dataLayer || [];
+</span></span><span id="line28"><span>			function gtag() { dataLayer.push(arguments); }
+</span></span><span id="line29"><span>			gtag('js', new Date());
+</span></span><span id="line30"><span>
+</span></span><span id="line31"><span>			gtag('config', 'G-Z8QTHYBHP3');
+</span></span><span id="line32"><span>		</span><span>&lt;/<span class="end-tag">script</span>&gt;</span><span>
+</span></span><span id="line33"><span>
+</span></span><span id="line34"><span>
+</span></span><span id="line35"><span>		</span><span>&lt;<span class="start-tag">script</span>&gt;</span><span>
+</span></span><span id="line36"><span>					let metrics = {}
+</span></span><span id="line37"><span>					const observer = new PerformanceObserver((list) =&gt; {
+</span></span><span id="line38"><span>						const entries = list.getEntries();
+</span></span><span id="line39"><span>
+</span></span><span id="line40"><span>						entries.forEach((entry) =&gt; {
+</span></span><span id="line41"><span>							// 根据不同的entry类型处理不同的性能指标
+</span></span><span id="line42"><span>							switch (entry.entryType) {
+</span></span><span id="line43"><span>								case 'navigation':
+</span></span><span id="line44"><span>									{
+</span></span><span id="line45"><span>										const navEntry = entry;
+</span></span><span id="line46"><span>										metrics = {
+</span></span><span id="line47"><span>											...metrics,
+</span></span><span id="line48"><span>											dns: navEntry.domainLookupEnd - navEntry.domainLookupStart,
+</span></span><span id="line49"><span>											response: navEntry.responseEnd - navEntry.responseStart,
+</span></span><span id="line50"><span>											dom_parse: navEntry.domInteractive - navEntry.responseEnd,
+</span></span><span id="line51"><span>											dom_ready:
+</span></span><span id="line52"><span>												navEntry.domContentLoadedEventEnd - navEntry.fetchStart,
+</span></span><span id="line53"><span>											resource: navEntry.domComplete - navEntry.domContentLoadedEventEnd,
+</span></span><span id="line54"><span>											first_interactive: navEntry.domInteractive - navEntry.fetchStart,
+</span></span><span id="line55"><span>											first_byte: navEntry.responseStart - navEntry.domainLookupStart,
+</span></span><span id="line56"><span>											loaded: navEntry.loadEventEnd - navEntry.fetchStart
+</span></span><span id="line57"><span>										};
+</span></span><span id="line58"><span>										sessionStorage.setItem('performance', JSON.stringify(metrics));
+</span></span><span id="line59"><span>										// 发送性能指标到阿里云日志服务
+</span></span><span id="line60"><span>									}
+</span></span><span id="line61"><span>									break;
+</span></span><span id="line62"><span>
+</span></span><span id="line63"><span>								case 'paint':
+</span></span><span id="line64"><span>									if (entry.name === 'first-paint') {
+</span></span><span id="line65"><span>										metrics = {
+</span></span><span id="line66"><span>											...metrics,
+</span></span><span id="line67"><span>											first_paint: entry.startTime,
+</span></span><span id="line68"><span>										};
+</span></span><span id="line69"><span>										sessionStorage.setItem('performance', JSON.stringify(metrics));
+</span></span><span id="line70"><span>									}
+</span></span><span id="line71"><span>									if (entry.name === 'first-contentful-paint') {
+</span></span><span id="line72"><span>										metrics = {
+</span></span><span id="line73"><span>											...metrics,
+</span></span><span id="line74"><span>											first_contentful_paint: entry.startTime,
+</span></span><span id="line75"><span>										};
+</span></span><span id="line76"><span>										sessionStorage.setItem('performance', JSON.stringify(metrics));
+</span></span><span id="line77"><span>									}
+</span></span><span id="line78"><span>									break;
+</span></span><span id="line79"><span>							}
+</span></span><span id="line80"><span>						});
+</span></span><span id="line81"><span>					});
+</span></span><span id="line82"><span>
+</span></span><span id="line83"><span>					// 观察的性能指标类型
+</span></span><span id="line84"><span>					observer.observe({
+</span></span><span id="line85"><span>						entryTypes: ['navigation', 'paint']
+</span></span><span id="line86"><span>					});
+</span></span><span id="line87"><span>		</span><span>&lt;/<span class="end-tag">script</span>&gt;</span><span>
+</span></span><span id="line88"><span>
+</span></span><span id="line89"><span>		</span><span>&lt;<span class="start-tag">script</span>&gt;</span><span>
+</span></span><span id="line90"><span>			function resizeIframe(obj) {
+</span></span><span id="line91"><span>				obj.style.height = obj.contentWindow.document.documentElement.scrollHeight + 'px';
+</span></span><span id="line92"><span>			}
+</span></span><span id="line93"><span>		</span><span>&lt;/<span class="end-tag">script</span>&gt;</span><span>
+</span></span><span id="line94"><span>
+</span></span><span id="line95"><span>		</span><span>&lt;<span class="start-tag">script</span>&gt;</span><span>
+</span></span><span id="line96"><span>			// On page load or when changing themes, best to add inline in `head` to avoid FOUC
+</span></span><span id="line97"><span>			const initTheme = () =&gt; {
+</span></span><span id="line98"><span>				const metaThemeColorTag = document.querySelector('meta[name="theme-color"]');
+</span></span><span id="line99"><span>				// 取用户浏览器设置的主题
+</span></span><span id="line100"><span>				const prefersTheme = window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+</span></span><span id="line101"><span>
+</span></span><span id="line102"><span>				if (!localStorage?.theme) {
+</span></span><span id="line103"><span>					localStorage.theme = prefersTheme;
+</span></span><span id="line104"><span>				}
+</span></span><span id="line105"><span>
+</span></span><span id="line106"><span>				if (localStorage.theme === 'system') {
+</span></span><span id="line107"><span>					document.documentElement.classList.add(prefersTheme);
+</span></span><span id="line108"><span>					metaThemeColorTag.setAttribute('content', prefersTheme === 'light' ? '#F4F6F8' : '#141618');
+</span></span><span id="line109"><span>				} else if (localStorage.theme === 'light') {
+</span></span><span id="line110"><span>					document.documentElement.classList.add('light');
+</span></span><span id="line111"><span>					metaThemeColorTag.setAttribute('content', '#F4F6F8');
+</span></span><span id="line112"><span>				} else {
+</span></span><span id="line113"><span>					document.documentElement.classList.add('dark');
+</span></span><span id="line114"><span>					metaThemeColorTag.setAttribute('content', '#141618');
+</span></span><span id="line115"><span>				}
+</span></span><span id="line116"><span>
+</span></span><span id="line117"><span>				window.matchMedia('(prefers-color-scheme: dark)').addListener((e) =&gt; {
+</span></span><span id="line118"><span>					if (localStorage.theme === 'system') {
+</span></span><span id="line119"><span>						if (e.matches) {
+</span></span><span id="line120"><span>							document.documentElement.classList.add('dark');
+</span></span><span id="line121"><span>							document.documentElement.classList.remove('light');
+</span></span><span id="line122"><span>							metaThemeColorTag.setAttribute('content', '#141618');
+</span></span><span id="line123"><span>						} else {
+</span></span><span id="line124"><span>							document.documentElement.classList.add('light');
+</span></span><span id="line125"><span>							document.documentElement.classList.remove('dark');
+</span></span><span id="line126"><span>							metaThemeColorTag.setAttribute('content', '#F4F6F8');
+</span></span><span id="line127"><span>						}
+</span></span><span id="line128"><span>					}
+</span></span><span id="line129"><span>				});
+</span></span><span id="line130"><span>
+</span></span><span id="line131"><span>				function setSplashImage() {
+</span></span><span id="line132"><span>					const logo = document.getElementById('logo');
+</span></span><span id="line133"><span>					const isDarkMode = document.documentElement.classList.contains('dark');
+</span></span><span id="line134"><span>					const splashContainer = document.getElementById('splash-screen');
+</span></span><span id="line135"><span>
+</span></span><span id="line136"><span>					if (isDarkMode) {
+</span></span><span id="line137"><span>						const darkImage = new Image();
+</span></span><span id="line138"><span>						darkImage.src = '/static/logoDark.svg';
+</span></span><span id="line139"><span>						splashContainer.style.backgroundColor = '#141618';
+</span></span><span id="line140"><span>
+</span></span><span id="line141"><span>						darkImage.onload = () =&gt; {
+</span></span><span id="line142"><span>							logo.src = '/static/logoDark.svg';
+</span></span><span id="line143"><span>							logo.style.filter = ''; // Ensure no inversion is applied if splash-dark.png exists
+</span></span><span id="line144"><span>						};
+</span></span><span id="line145"><span>
+</span></span><span id="line146"><span>						darkImage.onerror = () =&gt; {
+</span></span><span id="line147"><span>							logo.style.filter = 'invert(1)'; // Invert image if splash-dark.png is missing
+</span></span><span id="line148"><span>						};
+</span></span><span id="line149"><span>					} else {
+</span></span><span id="line150"><span>						splashContainer.style.backgroundColor = '#F4F6F8';
+</span></span><span id="line151"><span>					}
+</span></span><span id="line152"><span>				}
+</span></span><span id="line153"><span>
+</span></span><span id="line154"><span>				// Runs after classes are assigned
+</span></span><span id="line155"><span>				window.addEventListener('DOMContentLoaded', setSplashImage, { once: true });
+</span></span><span id="line156"><span>			};
+</span></span><span id="line157"><span>			initTheme();
+</span></span><span id="line158"><span>		</span><span>&lt;/<span class="end-tag">script</span>&gt;</span><span>
+</span></span><span id="line159"><span>
+</span></span><span id="line160"><span>		</span><span>&lt;<span class="start-tag">title</span>&gt;</span><span>Chat with Z.ai - Free AI Chatbot powered by GLM-4.5</span><span>&lt;/<span class="end-tag">title</span>&gt;</span><span>
+</span></span><span id="line161"><span>
+</span></span><span id="line162"><span>		</span><span>&lt;<span class="start-tag">script</span>&gt;</span><span>
+</span></span><span id="line163"><span>			// 炫酷的控制台介绍 - 根据语言显示
+</span></span><span id="line164"><span>			(function() {
+</span></span><span id="line165"><span>				// 检测用户语言偏好
+</span></span><span id="line166"><span>				const userLang = navigator.language || navigator.userLanguage;
+</span></span><span id="line167"><span>				const isChinese = userLang.startsWith('zh') || userLang.includes('CN') || userLang.includes('TW') || userLang.includes('HK');
+</span></span><span id="line168"><span>				
+</span></span><span id="line169"><span>				// 共同的 ASCII Logo
+</span></span><span id="line170"><span>				const logoLines = [
+</span></span><span id="line171"><span>					'%c███████╗     █████╗ ██╗',
+</span></span><span id="line172"><span>					'%c╚══███╔╝    ██╔══██╗██║',
+</span></span><span id="line173"><span>					'%c  ███╔╝     ███████║██║',
+</span></span><span id="line174"><span>					'%c ███╔╝      ██╔══██║██║',
+</span></span><span id="line175"><span>					'%c███████╗ ██╗██║  ██║██║',
+</span></span><span id="line176"><span>					'%c╚══════╝ ╚═╝╚═╝  ╚═╝╚═╝'
+</span></span><span id="line177"><span>				];
+</span></span><span id="line178"><span>				const logoColors = [
+</span></span><span id="line179"><span>					'color: #ff6b6b; font-family: monospace; font-size: 12px;',
+</span></span><span id="line180"><span>					'color: #4ecdc4; font-family: monospace; font-size: 12px;',
+</span></span><span id="line181"><span>					'color: #45b7d1; font-family: monospace; font-size: 12px;',
+</span></span><span id="line182"><span>					'color: #f9ca24; font-family: monospace; font-size: 12px;',
+</span></span><span id="line183"><span>					'color: #ff9ff3; font-family: monospace; font-size: 12px;',
+</span></span><span id="line184"><span>					'color: #6c5ce7; font-family: monospace; font-size: 12px;'
+</span></span><span id="line185"><span>				];
+</span></span><span id="line186"><span>
+</span></span><span id="line187"><span>				if (isChinese) {
+</span></span><span id="line188"><span>					// 中文版本
+</span></span><span id="line189"><span>					console.log('%c🚀 欢迎来到 Z.ai 🚀', 'color: #00d4ff; font-size: 20px; font-weight: bold; text-shadow: 0 0 10px #00d4ff;');
+</span></span><span id="line190"><span>					logoLines.forEach((line, index) =&gt; console.log(line, logoColors[index]));
+</span></span><span id="line191"><span>					console.log('');
+</span></span><span id="line192"><span>					console.log('%c✨ 基于开源GLM模型的智能AI助手', 'color: #a29bfe; font-size: 14px; font-weight: bold;');
+</span></span><span id="line193"><span>					console.log('%c🧠 支持文本生成、推理和深度研究', 'color: #fd79a8; font-size: 12px;');
+</span></span><span id="line194"><span>					console.log('%c🌍 为中英文用户量身定制', 'color: #00b894; font-size: 12px;');
+</span></span><span id="line195"><span>					console.log('%c💡 免费开源的ChatGPT替代方案', 'color: #fdcb6e; font-size: 12px;');
+</span></span><span id="line196"><span>					console.log('');
+</span></span><span id="line197"><span>					console.log('%c---', 'color: #ddd;');
+</span></span><span id="line198"><span>					console.log('%c由 ❤️ 和大量 ☕ 驱动', 'color: #e84393; font-size: 11px; font-style: italic;');
+</span></span><span id="line199"><span>					console.log('');
+</span></span><span id="line200"><span>					console.log('%c🚀 加入我们！我们正在招聘优秀人才！', 'color: #00b894; font-size: 13px; font-weight: bold;');
+</span></span><span id="line201"><span>					console.log('%c💼 查看职位: https://zhipu-ai.jobs.feishu.cn/s/stmyTm5lxaU', 'color: #0984e3; font-size: 12px; text-decoration: underline;');
+</span></span><span id="line202"><span>				} else {
+</span></span><span id="line203"><span>					// 英文版本
+</span></span><span id="line204"><span>					console.log('%c🚀 Welcome to Z.ai 🚀', 'color: #00d4ff; font-size: 20px; font-weight: bold; text-shadow: 0 0 10px #00d4ff;');
+</span></span><span id="line205"><span>					logoLines.forEach((line, index) =&gt; console.log(line, logoColors[index]));
+</span></span><span id="line206"><span>					console.log('');
+</span></span><span id="line207"><span>					console.log('%c✨ Advanced AI assistant powered by open-source GLM models', 'color: #a29bfe; font-size: 14px; font-weight: bold;');
+</span></span><span id="line208"><span>					console.log('%c🧠 Supports text generation, reasoning, and deep research', 'color: #fd79a8; font-size: 12px;');
+</span></span><span id="line209"><span>					console.log('%c🌍 Tailored for both English and Chinese users', 'color: #00b894; font-size: 12px;');
+</span></span><span id="line210"><span>					console.log('%c💡 Free and open-source ChatGPT alternative', 'color: #fdcb6e; font-size: 12px;');
+</span></span><span id="line211"><span>					console.log('');
+</span></span><span id="line212"><span>					console.log('%c---', 'color: #ddd;');
+</span></span><span id="line213"><span>					console.log('%cPowered by ❤️ and lots of ☕', 'color: #e84393; font-size: 11px; font-style: italic;');
+</span></span><span id="line214"><span>					console.log('');
+</span></span><span id="line215"><span>					console.log('%c🚀 Join us! We are hiring talented people!', 'color: #00b894; font-size: 13px; font-weight: bold;');
+</span></span><span id="line216"><span>					console.log('%c💼 View jobs: https://zhipu-ai.jobs.feishu.cn/s/stmyTm5lxaU', 'color: #0984e3; font-size: 12px; text-decoration: underline;');
+</span></span><span id="line217"><span>				}
+</span></span><span id="line218"><span>			})();
+</span></span><span id="line219"><span>		</span><span>&lt;/<span class="end-tag">script</span>&gt;</span><span>
+</span></span><span id="line220"><span>
+</span></span><span id="line221"><span>		
+</span></span><span id="line222"><span>		</span><span>&lt;<span class="start-tag">link</span> <span class="attribute-name">rel</span>="<a class="attribute-value">modulepreload</a>" <span class="attribute-name">href</span>="<a class="attribute-value" href="view-source:https://z-cdn.chatglm.cn/z-ai/frontend/prod-fe-1.0.76/_app/immutable/entry/start.Cw2U3zuZ.js">https://z-cdn.chatglm.cn/z-ai/frontend/prod-fe-1.0.76/_app/immutable/entry/start.Cw2U3zuZ.js</a>"&gt;</span><span>
+</span></span><span id="line223"><span>		</span><span>&lt;<span class="start-tag">link</span> <span class="attribute-name">rel</span>="<a class="attribute-value">modulepreload</a>" <span class="attribute-name">href</span>="<a class="attribute-value" href="view-source:https://z-cdn.chatglm.cn/z-ai/frontend/prod-fe-1.0.76/_app/immutable/chunks/BRSo3J9Q.js">https://z-cdn.chatglm.cn/z-ai/frontend/prod-fe-1.0.76/_app/immutable/chunks/BRSo3J9Q.js</a>"&gt;</span><span>
+</span></span><span id="line224"><span>		</span><span>&lt;<span class="start-tag">link</span> <span class="attribute-name">rel</span>="<a class="attribute-value">modulepreload</a>" <span class="attribute-name">href</span>="<a class="attribute-value" href="view-source:https://z-cdn.chatglm.cn/z-ai/frontend/prod-fe-1.0.76/_app/immutable/chunks/DAIILCid.js">https://z-cdn.chatglm.cn/z-ai/frontend/prod-fe-1.0.76/_app/immutable/chunks/DAIILCid.js</a>"&gt;</span><span>
+</span></span><span id="line225"><span>		</span><span>&lt;<span class="start-tag">link</span> <span class="attribute-name">rel</span>="<a class="attribute-value">modulepreload</a>" <span class="attribute-name">href</span>="<a class="attribute-value" href="view-source:https://z-cdn.chatglm.cn/z-ai/frontend/prod-fe-1.0.76/_app/immutable/chunks/CGPzV_o4.js">https://z-cdn.chatglm.cn/z-ai/frontend/prod-fe-1.0.76/_app/immutable/chunks/CGPzV_o4.js</a>"&gt;</span><span>
+</span></span><span id="line226"><span>		</span><span>&lt;<span class="start-tag">link</span> <span class="attribute-name">rel</span>="<a class="attribute-value">modulepreload</a>" <span class="attribute-name">href</span>="<a class="attribute-value" href="view-source:https://z-cdn.chatglm.cn/z-ai/frontend/prod-fe-1.0.76/_app/immutable/entry/app.DFOVOMSJ.js">https://z-cdn.chatglm.cn/z-ai/frontend/prod-fe-1.0.76/_app/immutable/entry/app.DFOVOMSJ.js</a>"&gt;</span><span>
+</span></span><span id="line227"><span>		</span><span>&lt;<span class="start-tag">link</span> <span class="attribute-name">rel</span>="<a class="attribute-value">modulepreload</a>" <span class="attribute-name">href</span>="<a class="attribute-value" href="view-source:https://z-cdn.chatglm.cn/z-ai/frontend/prod-fe-1.0.76/_app/immutable/chunks/C1FmrZbK.js">https://z-cdn.chatglm.cn/z-ai/frontend/prod-fe-1.0.76/_app/immutable/chunks/C1FmrZbK.js</a>"&gt;</span><span>
+</span></span><span id="line228"><span>		</span><span>&lt;<span class="start-tag">link</span> <span class="attribute-name">rel</span>="<a class="attribute-value">modulepreload</a>" <span class="attribute-name">href</span>="<a class="attribute-value" href="view-source:https://z-cdn.chatglm.cn/z-ai/frontend/prod-fe-1.0.76/_app/immutable/chunks/B-7MLv3j.js">https://z-cdn.chatglm.cn/z-ai/frontend/prod-fe-1.0.76/_app/immutable/chunks/B-7MLv3j.js</a>"&gt;</span><span>
+</span></span><span id="line229"><span>	</span><span>&lt;/<span class="end-tag">head</span>&gt;</span><span>
+</span></span><span id="line230"><span>
+</span></span><span id="line231"><span>	</span><span>&lt;<span class="start-tag">body</span> <span class="attribute-name">data-sveltekit-preload-data</span>="<a class="attribute-value">hover</a>"&gt;</span><span>
+</span></span><span id="line232"><span>				</span><span>&lt;<span class="start-tag">script</span>&gt;</span><span>
+</span></span><span id="line233"><span>			const env = location.hostname === 'chat.z.ai' ? 'prod' : 'pre';
+</span></span><span id="line234"><span>    !(function(c,b,d,a){c[a]||(c[a]={});c[a]=
+</span></span><span id="line235"><span>    {
+</span></span><span id="line236"><span>      pid: 'j2c03hoppk@9a8be198b65ba4b',
+</span></span><span id="line237"><span>			endpoint: 'https://j2c03hoppk-default-cn.rum.aliyuncs.com',
+</span></span><span id="line238"><span>      // 设置环境信息，参考值：'prod' | 'gray' | 'pre' | 'daily' | 'local'
+</span></span><span id="line239"><span>      env: env,
+</span></span><span id="line240"><span>      // 设置路由模式， 参考值：'history' | 'hash'
+</span></span><span id="line241"><span>      spaMode: 'history',
+</span></span><span id="line242"><span>      collectors: {
+</span></span><span id="line243"><span>        // 页面性能指标监听开关，默认开启
+</span></span><span id="line244"><span>        perf: true,
+</span></span><span id="line245"><span>        // WebVitals指标监听开关，默认开启
+</span></span><span id="line246"><span>        webVitals: true,
+</span></span><span id="line247"><span>        // Ajax监听开关，默认开启
+</span></span><span id="line248"><span>        api: true,
+</span></span><span id="line249"><span>        // 静态资源开关，默认开启
+</span></span><span id="line250"><span>        staticResource: true,
+</span></span><span id="line251"><span>        // JS错误监听开关，默认开启
+</span></span><span id="line252"><span>        jsError: true,
+</span></span><span id="line253"><span>        // 控制台错误监听开关，默认开启
+</span></span><span id="line254"><span>        consoleError: false,
+</span></span><span id="line255"><span>        // 用户行为监听开关，默认开启
+</span></span><span id="line256"><span>        action: true,
+</span></span><span id="line257"><span>      },
+</span></span><span id="line258"><span>      // 链路追踪配置开关，默认关闭
+</span></span><span id="line259"><span>      tracing: false,
+</span></span><span id="line260"><span>			parseViewName(url) {
+</span></span><span id="line261"><span>				const pathname = new URL(url).pathname;
+</span></span><span id="line262"><span>				if (!pathname) {
+</span></span><span id="line263"><span>					return '/';
+</span></span><span id="line264"><span>				}
+</span></span><span id="line265"><span>				return pathname.replace(/(.*)\/[a-f0-9-]+$/g, '$1');
+</span></span><span id="line266"><span>			},
+</span></span><span id="line267"><span>			evaluateApi(options, response) {
+</span></span><span id="line268"><span>
+</span></span><span id="line269"><span>				const traceId = response?.headers?.get?.('X-Trace-Id') || 'unknown';
+</span></span><span id="line270"><span>
+</span></span><span id="line271"><span>				return {
+</span></span><span id="line272"><span>					name: options.url.replace(/\/[a-f0-9-]{36}/g, '/**'),
+</span></span><span id="line273"><span>					properties: {
+</span></span><span id="line274"><span>						traceId
+</span></span><span id="line275"><span>					}
+</span></span><span id="line276"><span>				}
+</span></span><span id="line277"><span>			}
+</span></span><span id="line278"><span>    }
+</span></span><span id="line279"><span>    with(b)with(body)with(insertBefore(createElement("script"),firstChild))setAttribute("crossorigin","",src=d)
+</span></span><span id="line280"><span>})(window, document, "https://sdk.rum.aliyuncs.com/v2/browser-sdk.js", "__rum");
+</span></span><span id="line281"><span>		</span><span>&lt;/<span class="end-tag">script</span>&gt;</span><span>
+</span></span><span id="line282"><span>		</span><span>&lt;<span class="start-tag">div</span> <span class="attribute-name">style</span>="<a class="attribute-value">display: contents</a>"&gt;</span><span>
+</span></span><span id="line283"><span>			</span><span>&lt;<span class="start-tag">script</span>&gt;</span><span>
+</span></span><span id="line284"><span>				{
+</span></span><span id="line285"><span>					__sveltekit_1u0rkvl = {
+</span></span><span id="line286"><span>						base: "",
+</span></span><span id="line287"><span>						assets: "https://z-cdn.chatglm.cn/z-ai/frontend/prod-fe-1.0.76"
+</span></span><span id="line288"><span>					};
+</span></span><span id="line289"><span>
+</span></span><span id="line290"><span>					const element = document.currentScript.parentElement;
+</span></span><span id="line291"><span>
+</span></span><span id="line292"><span>					Promise.all([
+</span></span><span id="line293"><span>						import("https://z-cdn.chatglm.cn/z-ai/frontend/prod-fe-1.0.76/_app/immutable/entry/start.Cw2U3zuZ.js"),
+</span></span><span id="line294"><span>						import("https://z-cdn.chatglm.cn/z-ai/frontend/prod-fe-1.0.76/_app/immutable/entry/app.DFOVOMSJ.js")
+</span></span><span id="line295"><span>					]).then(([kit, app]) =&gt; {
+</span></span><span id="line296"><span>						kit.start(app, element);
+</span></span><span id="line297"><span>					});
+</span></span><span id="line298"><span>				}
+</span></span><span id="line299"><span>			</span><span>&lt;/<span class="end-tag">script</span>&gt;</span><span>
+</span></span><span id="line300"><span>		</span><span>&lt;/<span class="end-tag">div</span>&gt;</span><span>
+</span></span><span id="line301"><span>
+</span></span><span id="line302"><span>		</span><span>&lt;<span class="start-tag">div</span>
+</span></span><span id="line303"><span>			<span class="attribute-name">id</span>="<a class="attribute-value">splash-screen</a>"
+</span></span><span id="line304"><span>			<span class="attribute-name">style</span>="<a class="attribute-value">position: fixed; z-index: 100; top: 0; left: 0; width: 100%; height: 100%; background-color: #F4F6F8</a>"
+</span></span><span id="line305"><span>		&gt;</span><span>
+</span></span><span id="line306"><span>			</span><span>&lt;<span class="start-tag">style</span> <span class="attribute-name">type</span>="<a class="attribute-value">text/css</a>" <span class="attribute-name">nonce</span>="<a class="attribute-value"></a>"&gt;</span><span>
+</span></span><span id="line307"><span>				html {
+</span></span><span id="line308"><span>					overflow-y: scroll !important;
+</span></span><span id="line309"><span>				}
+</span></span><span id="line310"><span>			</span><span>&lt;/<span class="end-tag">style</span>&gt;</span><span>
+</span></span><span id="line311"><span>
+</span></span><span id="line312"><span>			</span><span>&lt;<span class="start-tag">img</span>
+</span></span><span id="line313"><span>				<span class="attribute-name">id</span>="<a class="attribute-value">logo</a>"
+</span></span><span id="line314"><span>				<span class="attribute-name">style</span>="<a class="attribute-value">
+</a></span></span><span id="line315"><span><a class="attribute-value">					position: absolute;
+</a></span></span><span id="line316"><span><a class="attribute-value">					width: auto;
+</a></span></span><span id="line317"><span><a class="attribute-value">					height: 6rem;
+</a></span></span><span id="line318"><span><a class="attribute-value">					top: 44%;
+</a></span></span><span id="line319"><span><a class="attribute-value">					left: 50%;
+</a></span></span><span id="line320"><span><a class="attribute-value">					transform: translateX(-50%);
+</a></span></span><span id="line321"><span><a class="attribute-value">				</a>"
+</span></span><span id="line322"><span>				<span class="attribute-name">src</span>="<a class="attribute-value" href="view-source:https://z-cdn.chatglm.cn/z-ai/frontend/static/logoLight.svg">https://z-cdn.chatglm.cn/z-ai/frontend/static/logoLight.svg</a>"
+</span></span><span id="line323"><span>			<span>/</span>&gt;</span><span>
+</span></span><span id="line324"><span>
+</span></span><span id="line325"><span>			</span><span>&lt;<span class="start-tag">div</span>
+</span></span><span id="line326"><span>				<span class="attribute-name">style</span>="<a class="attribute-value">
+</a></span></span><span id="line327"><span><a class="attribute-value">					position: absolute;
+</a></span></span><span id="line328"><span><a class="attribute-value">					top: 33%;
+</a></span></span><span id="line329"><span><a class="attribute-value">					left: 50%;
+</a></span></span><span id="line330"><span><a class="attribute-value">
+</a></span></span><span id="line331"><span><a class="attribute-value">					width: 24rem;
+</a></span></span><span id="line332"><span><a class="attribute-value">					transform: translateX(-50%);
+</a></span></span><span id="line333"><span><a class="attribute-value">
+</a></span></span><span id="line334"><span><a class="attribute-value">					display: flex;
+</a></span></span><span id="line335"><span><a class="attribute-value">					flex-direction: column;
+</a></span></span><span id="line336"><span><a class="attribute-value">					align-items: center;
+</a></span></span><span id="line337"><span><a class="attribute-value">				</a>"
+</span></span><span id="line338"><span>			&gt;</span><span>
+</span></span><span id="line339"><span>
+</span></span><span id="line340"><span>				</span><span>&lt;<span class="start-tag">div</span> <span class="attribute-name">style</span>="<a class="attribute-value">position: relative; width: 24rem; margin-top: 0.5rem</a>"&gt;</span><span>
+</span></span><span id="line341"><span>					</span><span>&lt;<span class="start-tag">div</span>
+</span></span><span id="line342"><span>						<span class="attribute-name">id</span>="<a class="attribute-value">progress-background</a>"
+</span></span><span id="line343"><span>						<span class="attribute-name">style</span>="<a class="attribute-value">
+</a></span></span><span id="line344"><span><a class="attribute-value">							position: absolute;
+</a></span></span><span id="line345"><span><a class="attribute-value">							width: 100%;
+</a></span></span><span id="line346"><span><a class="attribute-value">							height: 0.75rem;
+</a></span></span><span id="line347"><span><a class="attribute-value">
+</a></span></span><span id="line348"><span><a class="attribute-value">							border-radius: 9999px;
+</a></span></span><span id="line349"><span><a class="attribute-value">							background-color: #F4F6F8;
+</a></span></span><span id="line350"><span><a class="attribute-value">						</a>"
+</span></span><span id="line351"><span>					&gt;</span><span></span><span>&lt;/<span class="end-tag">div</span>&gt;</span><span>
+</span></span><span id="line352"><span>
+</span></span><span id="line353"><span>					</span><span>&lt;<span class="start-tag">div</span>
+</span></span><span id="line354"><span>						<span class="attribute-name">id</span>="<a class="attribute-value">progress-bar</a>"
+</span></span><span id="line355"><span>						<span class="attribute-name">style</span>="<a class="attribute-value">
+</a></span></span><span id="line356"><span><a class="attribute-value">							position: absolute;
+</a></span></span><span id="line357"><span><a class="attribute-value">							width: 0%;
+</a></span></span><span id="line358"><span><a class="attribute-value">							height: 0.75rem;
+</a></span></span><span id="line359"><span><a class="attribute-value">							border-radius: 9999px;
+</a></span></span><span id="line360"><span><a class="attribute-value">							background-color: #fff;
+</a></span></span><span id="line361"><span><a class="attribute-value">						</a>"
+</span></span><span id="line362"><span>						<span class="attribute-name">class</span>="<a class="attribute-value">bg-white</a>"
+</span></span><span id="line363"><span>					&gt;</span><span></span><span>&lt;/<span class="end-tag">div</span>&gt;</span><span>
+</span></span><span id="line364"><span>				</span><span>&lt;/<span class="end-tag">div</span>&gt;</span><span>
+</span></span><span id="line365"><span>			</span><span>&lt;/<span class="end-tag">div</span>&gt;</span><span>
+</span></span><span id="line366"><span>
+</span></span><span id="line367"><span>			</span><span class="comment">&lt;!-- &lt;span style="position: absolute; bottom: 32px; left: 50%; margin: -36px 0 0 -36px"&gt;
+</span></span><span id="line368"><span class="comment">				Footer content
+</span></span><span id="line369"><span class="comment">			&lt;/span&gt; --&gt;</span><span>
+</span></span><span id="line370"><span>		</span><span>&lt;/<span class="end-tag">div</span>&gt;</span><span>
+</span></span><span id="line371"><span>	</span><span>&lt;/<span class="end-tag">body</span>&gt;</span><span>
+</span></span><span id="line372"><span></span><span>&lt;/<span class="end-tag">html</span>&gt;</span><span>
+</span></span><span id="line373"><span>
+</span></span><span id="line374"><span></span><span class="error" title="Stray start tag “style”.">&lt;<span class="start-tag">style</span> <span class="attribute-name">type</span>="<a class="attribute-value">text/css</a>" <span class="attribute-name">nonce</span>="<a class="attribute-value"></a>"&gt;</span><span>
+</span></span><span id="line375"><span>	html {
+</span></span><span id="line376"><span>		overflow-y: hidden !important;
+</span></span><span id="line377"><span>	}
+</span></span><span id="line378"><span>
+</span></span><span id="line379"><span>	#splash-screen {
+</span></span><span id="line380"><span>		background: #F4F6F8;
+</span></span><span id="line381"><span>	}
+</span></span><span id="line382"><span>
+</span></span><span id="line383"><span>	html.dark #splash-screen {
+</span></span><span id="line384"><span>		background: #141618;
+</span></span><span id="line385"><span>	}
+</span></span><span id="line386"><span>
+</span></span><span id="line387"><span>	#progress-background {
+</span></span><span id="line388"><span>		display: none;
+</span></span><span id="line389"><span>	}
+</span></span><span id="line390"><span>
+</span></span><span id="line391"><span>	#progress-bar {
+</span></span><span id="line392"><span>		display: none;
+</span></span><span id="line393"><span>	}
+</span></span><span id="line394"><span>
+</span></span><span id="line395"><span>	html.her #logo {
+</span></span><span id="line396"><span>		display: none;
+</span></span><span id="line397"><span>	}
+</span></span><span id="line398"><span>
+</span></span><span id="line399"><span>	html.her #progress-background {
+</span></span><span id="line400"><span>		display: block;
+</span></span><span id="line401"><span>	}
+</span></span><span id="line402"><span>
+</span></span><span id="line403"><span>	html.her #progress-bar {
+</span></span><span id="line404"><span>		display: block;
+</span></span><span id="line405"><span>	}
+</span></span><span id="line406"><span>
+</span></span><span id="line407"><span>	@media (max-width: 24rem) {
+</span></span><span id="line408"><span>		html.her #progress-background {
+</span></span><span id="line409"><span>			display: none;
+</span></span><span id="line410"><span>		}
+</span></span><span id="line411"><span>
+</span></span><span id="line412"><span>		html.her #progress-bar {
+</span></span><span id="line413"><span>			display: none;
+</span></span><span id="line414"><span>		}
+</span></span><span id="line415"><span>	}
+</span></span><span id="line416"><span>
+</span></span><span id="line417"><span>	@keyframes pulse {
+</span></span><span id="line418"><span>		50% {
+</span></span><span id="line419"><span>			opacity: 0.65;
+</span></span><span id="line420"><span>		}
+</span></span><span id="line421"><span>	}
+</span></span><span id="line422"><span>
+</span></span><span id="line423"><span>	.animate-pulse-fast {
+</span></span><span id="line424"><span>		animation: pulse 1.5s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+</span></span><span id="line425"><span>	}
+</span></span><span id="line426"><span></span><span>&lt;/<span class="end-tag">style</span>&gt;</span><span>
+</span></span><span id="line427"><span></span></span></body></html>
