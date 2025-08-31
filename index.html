@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sky Glass IPTV Player</title>
+    <link rel="stylesheet" href="src/assets/styles.css">
+<script src="https://sites.super.myninja.ai/_assets/ninja-daytona-script.js"></script>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Sky Glass IPTV Player</h1>
+            <p>Stream your favorite channels in high definition</p>
+        </header>
+        
+        <div class="player-container">
+            <div class="video-section">
+                <div class="video-player">
+                    <video id="videoPlayer" width="100%" height="100%" controls>
+                        <source src="" type="application/x-mpegURL">
+                        Your browser does not support the video tag.
+                    </video>
+                </div>
+                
+                <div class="controls">
+                    <button class="control-btn play-btn" id="playBtn">Play</button>
+                    <button class="control-btn pause-btn" id="pauseBtn">Pause</button>
+                    <button class="control-btn stop-btn" id="stopBtn">Stop</button>
+                </div>
+            </div>
+            
+            <div class="channel-list" id="channelList">
+                <!-- Channel items will be dynamically added here -->
+                <div class="channel-item active" data-url="https://bitdash-a.akamaihd.net/content/sintel/hls/playlist.m3u8">
+                    <div class="channel-logo">S</div>
+                    <p class="channel-name">Sample Channel</p>
+                </div>
+                <div class="channel-item" data-url="https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8">
+                    <div class="channel-logo">T</div>
+                    <p class="channel-name">Test Stream</p>
+                </div>
+                <div class="channel-item" data-url="https://bitdash-a.akamaihd.net/content/MI201109210084_1/m3u8s/f08e80da-bf1d-4e3d-8899-f0f6155f6efa.m3u8">
+                    <div class="channel-logo">M</div>
+                    <p class="channel-name">Movie Stream</p>
+                </div>
+            </div>
+            
+            <div class="url-input-section">
+                <h2>Load Custom Stream</h2>
+                <input type="text" class="url-input" id="streamUrl" placeholder="Enter M3U8 stream URL...">
+                <button class="load-btn" id="loadBtn">Load Stream</button>
+            </div>
+            
+            <div class="status-bar" id="statusBar">
+                Ready to play streams
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/hls.js@latest"></script>
+    <script src="src/assets/script.js"></script>
+</body>
+</html>
